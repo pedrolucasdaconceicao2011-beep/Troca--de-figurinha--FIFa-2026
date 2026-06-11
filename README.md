@@ -1,0 +1,1 @@
+# Troca--de-figurinha--FIFa-2026
